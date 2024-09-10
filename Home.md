@@ -33,7 +33,7 @@ This project demonstrates a basic implementation of a RESTful API using Node.js,
 * Clone the repository
 * bash
 * Copy code
-* git clone https://github.com/your-username/your-repo-name.git
+* git clone https://github.com/kavindukaveesha/node_express_mongo_crud.git
 * cd your-repo-name
 * Install dependencies
 * bash
@@ -42,51 +42,51 @@ This project demonstrates a basic implementation of a RESTful API using Node.js,
 * Set up environment variables
 * Create a .env file in the root directory and add the following variables:
 
-makefile
-Copy code
-MONGO_URI = <Your MongoDB Connection String>
-PORT = 3000
-Run the application
-bash
-Copy code
-npm start
-The application will run on http://localhost:3000.
+* makefile
+* Copy code
+* MONGO_URI = <Your MongoDB Connection String>
+* PORT = 3000
+* Run the application
+* bash
+* Copy code
+* npm start
+* The application will run on http://localhost:3000.
 
-Usage
+## Usage
 Once the server is running, you can interact with the API using tools like Postman or curl. The available API routes allow you to create, read, update, and delete product records.
 
-Endpoints
-Method Endpoint Description
-GET /api/products Get a list of all products
-GET /api/products/:id Get details of a specific product
-POST /api/products Create a new product
-PUT /api/products/:id Update details of a specific product
-DELETE /api/products/:id Delete a specific product
-Example Requests
-Create a New Product (POST /api/products)
-json
-Copy code
-{
-"name": "Sample Product",
-"quantity": 100,
-"price": 29.99,
-"image": "http://example.com/image.png"
-}
-Update an Existing Product (PUT /api/products/:id)
-json
-Copy code
-{
-"name": "Updated Product",
-"quantity": 50,
-"price": 24.99
-}
-Delete a Product (DELETE /api/products/:id)
+## Endpoints
+* Method Endpoint Description
+* GET /api/products Get a list of all products
+* GET /api/products/:id Get details of a specific product
+* POST /api/products Create a new product
+* PUT /api/products/:id Update details of a specific product
+* DELETE /api/products/:id Delete a specific product
+* Example Requests
+* Create a New Product (POST /api/products)
+`json`
+`Copy code`
+`{`
+`"name": "Sample Product",`
+`"quantity": 100,`
+`"price": 29.99,`
+`"image": "http://example.com/image.png"`
+`}`
+`Update an Existing Product (PUT /api/products/:id)`
+`json`
+`Copy code`
+`{`
+`"name": "Updated Product",`
+`"quantity": 50,`
+`"price": 24.99`
+`}`
+* Delete a Product (DELETE /api/products/:id)
 Simply send a DELETE request to /api/products/:id.
 
-Screenshots
+* Screenshots
 
 1. List of Products
-
+![get all products](https://github.com/kavindukaveesha/node_express_mongo_crud/blob/main/ScreenShots/get_all_products.png)
 2. Create Product Form
 
 3. Product Details
