@@ -2,44 +2,45 @@
 This is a simple CRUD (Create, Read, Update, Delete) application built using Node.js, Express, and MongoDB. The application allows users to create, view, update, and delete product information in a MongoDB database.
 
 ## Table of Contents
-About
-Features
-Installation
-Usage
-Endpoints
-Screenshots
-License
-About
+* About 
+* Features
+* Installation
+* Usage
+* Endpoints
+* Screenshots
+* License
+* About
 This project demonstrates a basic implementation of a RESTful API using Node.js, Express, and MongoDB. The API manages a collection of products, each containing information like name, quantity, price, and an image URL.
 
-The CRUD operations include:
+## The CRUD operations include:
 
-Creating a new product
-Reading (retrieving) product information
-Updating product information
-Deleting a product
-Features
-Create, Read, Update, and Delete (CRUD) operations for products.
-RESTful API architecture.
-MongoDB database integration using Mongoose.
-Input validation for products (e.g., required fields like name and price).
-Installation
-Prerequisites
-Ensure you have the following installed:
+* Creating a new product
+* Reading (retrieving) product information
+* Updating product information
+* Deleting a product
+* Features
+* Create, Read, Update, and Delete (CRUD) operations for products.
+* RESTful API architecture.
+* MongoDB database integration using Mongoose.
+* Input validation for products (e.g., required fields like name and price).
+* Installation
+* Prerequisites
 
-Node.js (v12+)
-MongoDB (You can use MongoDB Atlas or local MongoDB instance)
-Clone the repository
-bash
-Copy code
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
-Install dependencies
-bash
-Copy code
-npm install
-Set up environment variables
-Create a .env file in the root directory and add the following variables:
+## Ensure you have the following installed:
+
+* Node.js (v12+)
+* MongoDB (You can use MongoDB Atlas or local MongoDB instance)
+* Clone the repository
+* bash
+* Copy code
+* git clone https://github.com/your-username/your-repo-name.git
+* cd your-repo-name
+* Install dependencies
+* bash
+* Copy code
+* npm install
+* Set up environment variables
+* Create a .env file in the root directory and add the following variables:
 
 makefile
 Copy code
